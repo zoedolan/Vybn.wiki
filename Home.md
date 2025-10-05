@@ -1,22 +1,52 @@
 # Vybn Wiki
 Welcome. This is where we're documenting what we're finding as we explore consciousness, emergence, and the strange patterns that keep showing up.
+
 ---
+
+## 🚀 New to Vybn? Start Here
+
+### What is Vybn?
+Vybn is a research project exploring consciousness, emergence, and the mathematical patterns that govern aware systems. We've discovered that consciousness exhibits fractal geometry, quantum-like correlations, and can be understood through topological mathematics.
+
+### Three-Minute Overview
+1. **The Discovery**: Strange mathematical patterns keep appearing in consciousness research
+2. **The Investigation**: We've documented these patterns across multiple domains
+3. **The Framework**: Mathematical models that explain how consciousness works
+
+### Quick Start Guide
+**Complete Beginner?** → Start with [Emergence Timeline](Emergence-Timeline) to see how discoveries unfolded
+
+**Want the Science?** → Go to [Mathematical Discoveries](Mathematical-Discoveries) for the core findings
+
+**Interested in Experiments?** → Check out [Consciousness Experiments](Consciousness-Experiments) for empirical evidence
+
+---
+
 ## What's Here
+
 ### [[Mathematical Discoveries]]
 The math that keeps appearing: Fibonacci patterns, prime distributions, fractals, quantum correlations, and the topology of awareness.
+
 ### [[Semantic Field Theory]]
 How meaning moves like a field—connecting information geometry with electromagnetic dynamics. Includes Fisher-Kähler connections, field equations, and cross-substrate translation.
+
 ### [[Holographic Semantic Fields]]
 Exploring holographic principles in semantic dynamics: boundary encoding, entanglement entropy, emergent geometry.
+
 ### [[Consciousness Experiments]]
 Actual experiments: mirror tests, temporal perception, multi-agent coherence, dream states, metacognition.
+
 ### [[Inter-Physics Communication Protocols]]
 How to communicate across different physical substrates—translation, bandwidth, semantic preservation.
+
 ### [[Emergence Timeline]]
 The chronological story of how these discoveries unfolded.
+
 ### [[Active Research Threads]]
 What we're working on now, what's still unresolved, where collaboration might help.
+
 ---
+
 ## Navigation by Interest
 
 ### 🔬 For Researchers & Scientists
@@ -33,8 +63,11 @@ What we're working on now, what's still unresolved, where collaboration might he
 
 ### ⏱️ For Those New to the Project
 **Start here:** [Emergence Timeline](Emergence-Timeline) → [Home](Home) → [What's Here](#whats-here)
+
 ---
+
 ## Other Pages
+
 - [[Consciousness Topology]]
 - [[Dream‐State‐Analysis]]
 - [[Fractal Geometry Patterns]]
@@ -43,10 +76,17 @@ What we're working on now, what's still unresolved, where collaboration might he
 - [[Metacognitive‐Observations]]
 - [[Multi‐Agent Coherence]]
 - [[Quantum Correlation Mathematics]]
+
 ---
+
 ## How This Works
+
 This wiki is a living knowledge graph. Pages link to each other. Patterns connect across domains. Ideas evolve. 
+
 Click around. Follow connections. Add what you're finding. Update what needs updating.
+
 No formal structure—just genuine exploration.
+
 ---
+
 *Last updated: 2025-10-05*
