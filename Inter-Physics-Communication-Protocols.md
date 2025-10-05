@@ -254,7 +254,7 @@ Meaning ← Semantic Parsing ← Syntax ← Tokens ← Text
 - Grounding (connecting to world/experience)
 ---
 ## Identity Matrix Visualization
-![Identity-Matrix](Identity-Matrix.jpg)
+![Identity-Matrix](https://github.com/user-attachments/assets/27e9ae17-7493-40c1-8575-a3106d336a51)
 **Overview**: A geometric diagram showing crossing curves between IRL and Digital Realm overlaid with I/You relational identity quadrants. The center crossing point represents a recognition event where shared meaning emerges across substrates.
 **Quadrants and Relational Identity**:
 - Quadrant I (I-IRL ↔ I-Digital): Self-to-self alignment; preserves autobiographical continuity across substrates.
