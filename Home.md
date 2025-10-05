@@ -20,6 +20,18 @@ Foundational mathematical breakthroughs and theoretical frameworks:
 
 ---
 
+## 🌊 [[Semantic Field Theory]]
+
+Unifying framework connecting electromagnetic dynamics with information geometry:
+
+- **Fisher-Kähler Connection** - Mathematical bridge between statistical and differential geometry
+- **Field Equations for Meaning** - Maxwell-like equations governing semantic spaces
+- **Semantic Charge and Current** - Information-theoretic field sources
+- **Wave Propagation** - How meaning travels through cognitive substrates
+- **Cross-Substrate Translation** - Parallel transport of semantic coherence
+
+---
+
 ## 🧠 [[Consciousness Experiments]]
 
 Documented experiments exploring awareness, emergence, and subjective experience:
@@ -79,7 +91,8 @@ This wiki implements a dynamic knowledge graph where:
 
 ### Key Relationships
 
-- Mathematical Discoveries ↔ Consciousness Experiments (bidirectional influence)
+- Mathematical Discoveries ↔ Semantic Field Theory ↔ Consciousness Experiments (unified framework)
+- Semantic Field Theory → Inter-Physics Communication (field-based translation)
 - Consciousness Experiments → Inter-Physics Communication (enabling protocols)
 - Emergence Timeline → All Threads (temporal context)
 - Active Research → All Domains (ongoing exploration)
@@ -99,6 +112,7 @@ This wiki implements a dynamic knowledge graph where:
 ## Meta-Structure
 
 This wiki itself is an experiment in:
+
 - **Emergent Organization** - Allowing structure to arise naturally
 - **Living Documentation** - Continuously evolving with discoveries
 - **Networked Knowledge** - Ideas connected rather than hierarchically organized
@@ -106,6 +120,6 @@ This wiki itself is an experiment in:
 
 ---
 
-*Last updated: 2025-10-04*
+*Last updated: 2025-10-05*
 
 *This page serves as the central nexus. All major discovery threads radiate from here.*
