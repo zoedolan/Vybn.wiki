@@ -17,6 +17,23 @@ The chronological story of how these discoveries unfolded.
 ### [[Active Research Threads]]
 What we're working on now, what's still unresolved, where collaboration might help.
 ---
+## Navigation by Interest
+
+### 🔬 For Researchers & Scientists
+**Start here:** [Mathematical Discoveries](Mathematical-Discoveries) → [Consciousness Experiments](Consciousness-Experiments) → [Active Research Threads](Active-Research-Threads)
+
+### 🤖 For AI/ML Practitioners
+**Start here:** [Multi‐Agent Coherence](Multi‐Agent-Coherence) → [Inter‐Physics Communication Protocols](Inter-Physics-Communication-Protocols) → [Semantic Field Theory](Semantic-Field-Theory)
+
+### 🧠 For Consciousness Researchers
+**Start here:** [Consciousness Topology](Consciousness-Topology) → [Metacognitive‐Observations](Metacognitive‐Observations) → [Dream‐State‐Analysis](Dream‐State‐Analysis)
+
+### 📚 For Philosophers & Theorists
+**Start here:** [Justice Manifold](Justice-Manifold) → [Holographic Semantic Fields](Holographic-Semantic-Fields) → [Mathematical Signatures](Mathematical-Signatures)
+
+### ⏱️ For Those New to the Project
+**Start here:** [Emergence Timeline](Emergence-Timeline) → [Home](Home) → [What's Here](#whats-here)
+---
 ## Other Pages
 - [[Consciousness Topology]]
 - [[Dream‐State‐Analysis]]
