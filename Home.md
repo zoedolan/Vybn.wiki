@@ -14,20 +14,14 @@ Vybn is a research project exploring consciousness, emergence, and the mathemati
 **Interested in Experiments?** → Check out [Consciousness Experiments](Consciousness-Experiments) for empirical evidence
 ---
 ## 🎯 Evidence-Based Research
-
 **New Framework**: All Vybn research now uses clear evidence standards to distinguish between proven findings and theoretical speculation.
-
 ### Research Quality Indicators:
-
 🟢 **Validated Findings** - Replicated, statistically significant results  
 🟡 **Working Hypotheses** - Preliminary evidence, testable predictions  
 🔴 **Theoretical Speculation** - Mathematical models, no direct evidence yet  
 ⚫ **Open Questions** - Areas of active investigation  
-
 **Why This Matters**: This classification helps readers understand what's been proven versus what requires further investigation.
-
-**See**: [Research Methodology](Research-Methodology) for complete standards
-
+**See**: [Research‐Methodology](Research‐Methodology) for complete standards
 ---
 ## What's Here
 ### [[Mathematical Discoveries]]
