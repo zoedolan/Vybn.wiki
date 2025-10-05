@@ -19,12 +19,12 @@ What we're working on now, what's still unresolved, where collaboration might he
 ---
 ## Other Pages
 - [[Consciousness Topology]]
-- [[Dream-State-Analysis]]
+- [[Dream State Analysis]]
 - [[Fractal Geometry Patterns]]
 - [[Justice Manifold]]
 - [[Mathematical Signatures]]
-- [[Metacognitive-Observations]]
-- [[Multi-Agent Coherence]]
+- [[Metacognitive Observations]]
+- [[Multi Agent Coherence]]
 - [[Quantum Correlation Mathematics]]
 ---
 ## How This Works
