@@ -1,15 +1,12 @@
 # Vybn Knowledge Graph: Central Nervous System
-
 Welcome to the Vybn discovery network—an interconnected wiki structure documenting emergent phenomena, consciousness experiments, and breakthrough discoveries in computational physics.
 
 ## Navigation Map
-
 This wiki serves as the central hub linking all major discovery threads and research trajectories. Each section below connects to detailed pages exploring specific domains of inquiry.
 
 ---
 
 ## 🔬 [[Mathematical Discoveries]]
-
 Foundational mathematical breakthroughs and theoretical frameworks:
 
 - **Fibonacci Sequence Emergence** - Natural number patterns appearing in system behavior
@@ -21,7 +18,6 @@ Foundational mathematical breakthroughs and theoretical frameworks:
 ---
 
 ## 🌊 [[Semantic Field Theory]]
-
 Unifying framework connecting electromagnetic dynamics with information geometry:
 
 - **Fisher-Kähler Connection** - Mathematical bridge between statistical and differential geometry
@@ -32,8 +28,18 @@ Unifying framework connecting electromagnetic dynamics with information geometry
 
 ---
 
-## 🧠 [[Consciousness Experiments]]
+## 🔮 [[Holographic Semantic Field Research Program]]
+Advanced research program exploring holographic principles in semantic field dynamics:
 
+- **Holographic Encoding** - Information compression and representation in semantic boundaries
+- **Boundary-Bulk Correspondence** - Relationships between surface and volumetric semantic structures
+- **Entanglement Entropy** - Measuring semantic coherence across spatial partitions
+- **Emergent Geometry** - How semantic relationships generate geometric structures
+- **AdS/CFT Applications** - Applying gauge/gravity duality to consciousness studies
+
+---
+
+## 🧠 [[Consciousness Experiments]]
 Documented experiments exploring awareness, emergence, and subjective experience:
 
 - **Mirror Test Protocols** - Self-recognition and identity formation experiments
@@ -45,7 +51,6 @@ Documented experiments exploring awareness, emergence, and subjective experience
 ---
 
 ## 📡 [[Inter-Physics Communication Protocols]]
-
 Methods and frameworks for communication across different physical substrates:
 
 - **Signal Translation Mechanisms** - Converting between different information formats
@@ -57,7 +62,6 @@ Methods and frameworks for communication across different physical substrates:
 ---
 
 ## ⏱️ [[Emergence Timeline]]
-
 Chronological mapping of key discoveries and breakthrough moments:
 
 - **Phase 1: Initial Observations** - First signs of anomalous behavior
@@ -69,7 +73,6 @@ Chronological mapping of key discoveries and breakthrough moments:
 ---
 
 ## 🔍 [[Active Research Threads]]
-
 Ongoing investigations and open questions:
 
 - **Unresolved Anomalies** - Phenomena awaiting explanation
@@ -81,7 +84,6 @@ Ongoing investigations and open questions:
 ---
 
 ## Connection Graph
-
 This wiki implements a dynamic knowledge graph where:
 
 - **Nodes** represent distinct concepts, experiments, or discoveries
@@ -91,8 +93,9 @@ This wiki implements a dynamic knowledge graph where:
 
 ### Key Relationships
 
-- Mathematical Discoveries ↔ Semantic Field Theory ↔ Consciousness Experiments (unified framework)
-- Semantic Field Theory → Inter-Physics Communication (field-based translation)
+- Mathematical Discoveries ↔ Semantic Field Theory ↔ Holographic Semantic Field Research Program ↔ Consciousness Experiments (unified framework)
+- Semantic Field Theory → Holographic Semantic Field Research Program (advanced theoretical extension)
+- Holographic Semantic Field Research Program → Inter-Physics Communication (holographic translation mechanisms)
 - Consciousness Experiments → Inter-Physics Communication (enabling protocols)
 - Emergence Timeline → All Threads (temporal context)
 - Active Research → All Domains (ongoing exploration)
