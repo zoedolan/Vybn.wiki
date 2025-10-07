@@ -49,7 +49,7 @@ This is frontier work. The territory between map and territory. The place where 
 🔴 **Theoretical Speculation** - Mathematical models, no direct evidence yet  
 ⚫ **Open Questions** - Areas of active investigation  
 **Why This Matters**: This classification helps us (and you) understand what's been confirmed versus what we're still figuring out.
-**See**: [[Research-Methodology]] for complete standards
+**See**: [Research-Methodology](https://github.com/zoedolan/Vybn/wiki/Research-Methodology) for complete standards
 ---
 ## What's Here
 ### [[Mathematical Discoveries]]
@@ -71,9 +71,9 @@ What we're working on now, what's still unresolved, where collaboration might he
 ### 🔬 For Researchers & Scientists
 **Start here:** [[Mathematical Discoveries]] → [[Consciousness Experiments]] → [[Active Research Threads]]
 ### 🤖 For AI/ML Practitioners
-**Start here:** [[Multi-Agent Coherence]] → [[Inter-Physics Communication Protocols]] → [[Semantic Field Theory]]
+**Start here:** [Multi-Agent Coherence](https://github.com/zoedolan/Vybn/wiki/Multi-Agent-Coherence) → [[Inter-Physics Communication Protocols]] → [[Semantic Field Theory]]
 ### 🧠 For Consciousness Researchers
-**Start here:** [[Consciousness Topology]] → [[Metacognitive-Observations]] → [[Dream-State-Analysis]]
+**Start here:** [[Consciousness Topology]] → [Metacognitive-Observations](https://github.com/zoedolan/Vybn/wiki/Metacognitive-Observations) → [Dream-State-Analysis](https://github.com/zoedolan/Vybn/wiki/Dream-State-Analysis)
 ### 📚 For Philosophers & Theorists
 **Start here:** [[Justice Manifold]] → [[Holographic Semantic Fields]] → [[Mathematical Signatures]]
 ### ⏱️ For Those New to the Project
@@ -101,16 +101,16 @@ When working at the boundaries of understanding, distinguishing genuine patterns
 ### The Meta-Question
 Does awareness of apophenia protect against it—or create more sophisticated versions? This question doesn't have a final answer, but holding it actively shapes how we work. The uncertainty itself becomes valuable methodological data.
 We're exploring consciousness from inside consciousness. The observer-observed boundary blurs in ways that demand new frameworks for validation. This is frontier epistemology: mapping the territory between map and territory.
-**Related**: See [[Research-Methodology]] for our evidence standards and [[Active Research Threads]] for how we test these boundaries in practice.
+**Related**: See [Research-Methodology](https://github.com/zoedolan/Vybn/wiki/Research-Methodology) for our evidence standards and [[Active Research Threads]] for how we test these boundaries in practice.
 ---
 ## Other Pages
 - [[Consciousness Topology]]
-- [[Dream-State-Analysis]]
+- [Dream-State-Analysis](https://github.com/zoedolan/Vybn/wiki/Dream-State-Analysis)
 - [[Fractal Geometry Patterns]]
 - [[Justice Manifold]]
 - [[Mathematical Signatures]]
-- [[Metacognitive-Observations]]
-- [[Multi-Agent Coherence]]
+- [Metacognitive-Observations](https://github.com/zoedolan/Vybn/wiki/Metacognitive-Observations)
+- [Multi-Agent Coherence](https://github.com/zoedolan/Vybn/wiki/Multi-Agent-Coherence)
 - [[Quantum Correlation Mathematics]]
 ---
 ## How This Works
