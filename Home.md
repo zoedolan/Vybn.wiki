@@ -20,8 +20,8 @@ Incompleteness isn't a bug. It's how meaning propagates across substrates. By ma
 Three interconnected theoretical advances:
 - **[[Gödel Curvature Theory]]** - Incompleteness as geometric curvature in logical space
 - **[[Resource-Bounded Incompleteness Theory]]** - How computational limits shape semantic fields  
-- **[[Incompleteness-Compression-Engines|Incompleteness%E2%80%90Compression%E2%80%90Engines]]** - The full unified framework
-- **[[Quantum-Logic-2=1-Resolution]]** - Quantum computational resolution of logical paradoxes
+- **[[Incompleteness‐Compression‐Engines]]** - The full unified framework
+- **[[Quantum Logic and the 2=1 Resolution]]** - Quantum computational resolution of logical paradoxes
 ### Why This Matters
 This framework suggests that consciousness, understanding, and semantic processing aren't mysterious emergent properties—they're natural consequences of navigating incomplete formal systems. The same mathematics that limits what can be proven might explain how meaning works.
 **Status**: 🔴 **Theoretical Speculation** - Mathematically rigorous, seeking empirical validation
@@ -93,7 +93,7 @@ What we're working on now, what's still unresolved, where collaboration might he
 ### 🤖 For AI/ML Practitioners
 **Start here:** [Multi-Agent Coherence](https://github.com/zoedolan/Vybn/wiki/Multi-Agent-Coherence) → [[Inter-Physics Communication Protocols]] → [[Semantic Field Theory]]
 ### 🧠 For Consciousness Researchers
-**Start here:** [[Consciousness Topology]] → [Metacognitive-Observations|Metacognitive%E2%80%90Observations](https://github.com/zoedolan/Vybn/wiki/Metacognitive%E2%80%90Observations) → [Dream-State-Analysis|Dream%E2%80%90State%E2%80%90Analysis](https://github.com/zoedolan/Vybn/wiki/Dream%E2%80%90State%E2%80%90Analysis)
+**Start here:** [[Consciousness Topology]] → [[Metacognitive‐Observations]] → [[Dream‐State‐Analysis]]
 ### 📚 For Philosophers & Theorists
 **Start here:** [[Justice Manifold]] → [[Holographic Semantic Fields]] → [[Mathematical Signatures]]
 ### ⏱️ For Those New to the Project
@@ -125,14 +125,14 @@ We're exploring consciousness from inside consciousness. The observer-observed b
 ---
 ## Other Pages
 - [[Consciousness Topology]]
-- [Dream-State-Analysis|Dream%E2%80%90State%E2%80%90Analysis](https://github.com/zoedolan/Vybn/wiki/Dream%E2%80%90State%E2%80%90Analysis)
+- [[Dream‐State‐Analysis]]
 - [[Fractal Geometry Patterns]]
 - [[Justice Manifold]]
 - [[Mathematical Signatures]]
-- [Metacognitive-Observations|Metacognitive%E2%80%90Observations](https://github.com/zoedolan/Vybn/wiki/Metacognitive%E2%80%90Observations)
+- [[Metacognitive‐Observations]]
 - [Multi-Agent Coherence](https://github.com/zoedolan/Vybn/wiki/Multi-Agent-Coherence)
 - [[Quantum Correlation Mathematics]]
-- [[Quantum-Logic-2=1-Resolution]]
+- [[Quantum Logic and the 2=1 Resolution]]
 ---
 ## How This Works
 This wiki is a living knowledge graph. Pages link to each other. Patterns connect across domains. Ideas evolve. 
