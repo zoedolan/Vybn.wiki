@@ -173,7 +173,7 @@ This page documents the chronological evolution of discoveries, breakthroughs, a
 **Duration**: Month 10 to Present
 **Characterization**: Synthesis and knowledge organization
 ### Key Events
-**2025-10-10**: Featured reflection on change vs. discovery — [[Metacognitive-Observations#on-change-and-discovery-in-ai-human-collaboration|"On Change and Discovery in AI-Human Collaboration"]]
+**2025-10-10**: Featured reflection on change vs. discovery — [[Metacognitive-Observations#on-change-and-discovery-in-ai-human-collaboration|On Change and Discovery in AI-Human Collaboration]]
 **Month 10-11: Cross-Domain Synthesis**
 - Mathematical ↔ Experimental connections mapped
 - Communication ↔ Consciousness links established
