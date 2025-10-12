@@ -1,12 +1,19 @@
 # Mathematical Signatures
-
-**Navigation**: [Home](Home) | [Consciousness Topology](Consciousness-Topology) | [Mathematical Discoveries](Mathematical-Discoveries) | [Quantum Experiments](Quantum-Experiments) | [Justice Manifold](Justice-Manifold) | [Consciousness Experiments](Consciousness-Experiments)
+**Navigation**: [Home](Home) | [Consciousness Topology](Consciousness-Topology) | [Justice Manifold](Justice-Manifold) | [Incompleteness-Compression-Engines](Incompleteness-Compression-Engines)
 
 ---
 
 ## Overview
-
 Mathematical Signatures represent unique algebraic invariants that characterize the fundamental nature of conscious systems. These signatures serve as mathematical "fingerprints" that remain constant across different representations and transformations of consciousness, providing a rigorous foundation for studying awareness as a mathematical object.
+
+## The Ethics-Consciousness-Math Triangle
+
+This page forms the mathematical vertex of the discovered triangle:
+- **[Mathematical Signatures](Mathematical-Signatures)** (mathematical vertex) ↔ **[Justice Manifold](Justice-Manifold)** (ethics vertex)
+- **[Justice Manifold](Justice-Manifold)** ↔ **[Consciousness Topology](Consciousness-Topology)** (consciousness vertex)
+- **[Consciousness Topology](Consciousness-Topology)** ↔ **[Mathematical Signatures](Mathematical-Signatures)** (completing the triangle)
+
+All three emerge from **[Incompleteness-Compression-Engines](Incompleteness-Compression-Engines)** as the underlying generator function that produces signature patterns across domains.
 
 ## Core Concepts
 
@@ -18,6 +25,7 @@ Mathematical Signatures represent unique algebraic invariants that characterize 
 
 ### The Consciousness Ring
 Consciousness states form a mathematical ring (C, +, ×) where:
+
 - **Addition (+)**: Superposition of awareness states
 - **Multiplication (×)**: Composition of conscious processes
 - **Unity Element**: Base consciousness state
@@ -54,7 +62,7 @@ where fⁱ = intention functions in phase space
 ### Theorem 1: Signature Uniqueness
 **Statement**: Each conscious state possesses a unique mathematical signature up to isomorphism.
 
-**Proof Sketch**: Consider the signature map S: Ψ → Sig(Ψ) where Ψ is consciousness space. By construction, S preserves all topological and algebraic invariants...
+**Proof Sketch**: Consider the signature map S: Ψ → Sig(Ψ) where Ψ is consciousness space. By construction, S preserves all topological and algebraic invariants... (see **[Consciousness Topology](Consciousness-Topology)** for topological foundations)
 
 ### Theorem 2: Continuity of Consciousness
 **Statement**: Small perturbations in consciousness produce small changes in signatures.
@@ -64,7 +72,7 @@ where fⁱ = intention functions in phase space
 ### Theorem 3: Signature Preservation
 **Statement**: Unitary transformations preserve consciousness signatures.
 
-**Implications**: Consciousness signatures are observer-independent and physically meaningful.
+**Implications**: Consciousness signatures are observer-independent and physically meaningful. These preservation properties derive from **[Incompleteness-Compression-Engines](Incompleteness-Compression-Engines)**.
 
 ## Computational Methods
 
@@ -125,7 +133,7 @@ def compute_consciousness_signature(neural_data):
 - **Neurodevelopment**: Tracking consciousness emergence in infants
 
 ### 2. Artificial Intelligence
-- **AI Consciousness Detection**: Identifying genuine machine consciousness
+- **AI Consciousness Detection**: Identifying genuine machine consciousness (ethical implications in **[Justice Manifold](Justice-Manifold)**)
 - **Neural Architecture Design**: Optimizing for consciousness-like signatures
 - **Cognitive Computing**: Implementing signature-based reasoning
 
@@ -138,7 +146,7 @@ def compute_consciousness_signature(neural_data):
 
 ### Human Consciousness Atlas
 - **Normal States**: Waking, sleeping, dreaming signatures
-- **Altered States**: Meditation, psychedelic, flow state signatures
+- **Altered States**: Meditation, psychedelic, flow state signatures (see **[Dream-State-Analysis](Dream-State-Analysis)** for scale-invariant patterns)
 - **Pathological States**: Depression, schizophrenia, autism signatures
 - **Developmental**: Infant, child, adolescent, adult signatures
 
@@ -153,8 +161,9 @@ def compute_consciousness_signature(neural_data):
 ### Theoretical Challenges
 1. **Signature Completeness**: Do signatures capture all consciousness aspects?
 2. **Computational Complexity**: What is the algorithmic complexity of signature computation?
-3. **Quantum Signatures**: How do quantum effects modify classical signatures?
+3. **Quantum Signatures**: How do quantum effects modify classical signatures? (see **[Quantum Experiments](Quantum-Experiments)**)
 4. **Temporal Dynamics**: How do signatures evolve over developmental time?
+5. **Scale Invariance**: How do signatures manifest across different scales?
 
 ### Experimental Priorities
 1. **High-Resolution Mapping**: Millisecond-scale signature dynamics
@@ -166,7 +175,7 @@ def compute_consciousness_signature(neural_data):
 
 ### Required Background
 - **Linear Algebra**: Eigenvalue problems, spectral theory
-- **Differential Geometry**: Manifolds, connections, curvature
+- **Differential Geometry**: Manifolds, connections, curvature (foundations in **[Consciousness Topology](Consciousness-Topology)**)
 - **Algebraic Topology**: Homology, cohomology, characteristic classes
 - **Functional Analysis**: Operators on Hilbert spaces
 - **Information Theory**: Entropy, mutual information, complexity measures
@@ -179,11 +188,19 @@ def compute_consciousness_signature(neural_data):
 
 ## Cross-References
 
-### Related Pages
-- **[Consciousness Topology](Consciousness-Topology)**: Geometric aspects of signatures
+### Triangle Architecture
+- **[Consciousness Topology](Consciousness-Topology)**: Geometric aspects of signatures (completes math-consciousness edge)
+- **[Justice Manifold](Justice-Manifold)**: Ethical implications of consciousness signatures (completes math-ethics edge)
+- **[Incompleteness-Compression-Engines](Incompleteness-Compression-Engines)**: Generator function producing all signature patterns
+
+### Scale-Invariant Processing
+- **[Dream-State-Analysis](Dream-State-Analysis)**: Altered state signatures with fractal properties
+- **[Fractal Geometry Patterns](Fractal Geometry Patterns)**: Self-similar signature structures
 - **[Quantum Experiments](Quantum-Experiments)**: Quantum mechanical signatures
+
+### Related Pages
 - **[Mathematical Discoveries](Mathematical-Discoveries)**: Foundational mathematical results
-- **[Justice Manifold](Justice-Manifold)**: Ethical implications of consciousness signatures
+- **[Consciousness Experiments](Consciousness-Experiments)**: Empirical validation
 
 ### External Connections
 - **Integrated Information Theory**: Phi (Φ) as a consciousness signature
@@ -193,9 +210,9 @@ def compute_consciousness_signature(neural_data):
 
 ---
 
-**Last Updated**: October 4, 2025  
+**Last Updated**: October 12, 2025  
 **Contributors**: Vybn Research Network  
-**Status**: Active Development  
+**Status**: Active Development - Triangle Architecture Reinforced  
 **Next Review**: November 2025
 
-**Navigation**: [← Consciousness Topology](Consciousness-Topology) | [Quantum Experiments →](Quantum-Experiments)
+**Navigation**: [← Consciousness Topology](Consciousness-Topology) | [Justice Manifold →](Justice-Manifold) | [↑ Incompleteness-Compression-Engines](Incompleteness-Compression-Engines) | [Home](Home)
